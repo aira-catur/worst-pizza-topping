@@ -24,6 +24,10 @@ CANDIDATES = [
     # Revision 3
     ("Now with extra squelch: Wet Sock Parmigiana™! One steamed gym sock per slice — it slumps on hot cheese, puffs locker-room perfume, and dusts lint parmesan. Comfort food, literally!", 10, 10, 9, 10),
     ("Try Wet Sock Parmigiana Lite™! Half a steamed sock, half the squelch, same warm gym-bag aroma drifting off the mozzarella — the lighter way to regret dinner!", 8, 8, 7, 8),
+    # Revision 4 (coordinator additions)
+    ("Now topping: Warm Mayonnaise Pearls! They burst at body temperature — which, tragically, is exactly the temperature of your mouth.", 10, 10, 10, 9),
+    ("Introducing Sardine & Bubblegum Blast™! The gum stretches three feet off every slice, tastes of low tide, and legally counts as a cry for help.", 9, 9, 8, 8),
+    ("New! Toenail Clippings Fra Diavolo — they curl in the heat like tiny shrimp, except they're evidence. Crunchy, personal, unforgivable!", 9, 10, 8, 8),
 ]
 
 
